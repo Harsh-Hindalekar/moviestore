@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import '../css/navbar.css'
 function Navbar() {
   return (
     <nav className="navbar">
@@ -8,7 +9,7 @@ function Navbar() {
 
       <div className="navbar-links">
         <Link to="/" className="nav-link">Home</Link>
-        <Link to="/Favorites" className="navbar-link">Favorites</Link>
+        <Link to="/Favorites" className="nav-link">Favorites</Link>
       </div>
     </nav>
   );

@@ -1,3 +1,6 @@
+import React from "react";
+import '../css/movieCard.css'
+
 function MovieCard({movie}){
     function onClickHandler(){
         alert("clicked")

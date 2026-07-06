@@ -1,3 +1,6 @@
+import React from "react";
+import '../css/movieCard.css'
+
 function Favorites(){
     return(
         <div className="favorites-empty">

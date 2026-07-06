@@ -1,13 +1,15 @@
 import MovieCard from "../components/MovieCard"
 import { useState } from "react"
+import '../css/movieCard.css'
+
 function Home(){
     const[searchQuery , setSearchQuerry] = useState("");
     const movies =[
-        {id:1, title:"inception", release_date:"2010", url:"https://m.media-amazon.com/images/I/51s+4Z1z5-L._AC_.jpg"},
-        {id:2, title:"Dhurandhar", release_date:"2025", url:"https://m.media-amazon.com/images/I/51s+4Z1z5-L._AC_.jpg"},    
-        {id:3, title:"Dhurandhar2", release_date:"2025", url:"https://m.media-amazon.com/images/I/51s+4Z1z5-L._AC_.jpg"},
-        {id:4, title:"Narnia 1",release_date:"2005", url:"https://m.media-amazon.com/images/I/51s+4Z1z5-L._AC_.jpg"},
-        {id:5, title:"Harry Potter 1",release_date:"2001", url:"https://m.media-amazon.com/images/I/51s+4Z1z5-L._AC_.jpg"},
+        {id:1, title:"inception", release_date:"2010"},
+        {id:2, title:"Dhurandhar", release_date:"2025"},
+        {id:3, title:"Dhurandhar2", release_date:"2025"},
+        {id:4, title:"Narnia 1",release_date:"2005"},
+        {id:5, title:"Harry Potter 1",release_date:"2001"}
     ]
     const searchbar=(e)=>{
         e.preventDefault()
