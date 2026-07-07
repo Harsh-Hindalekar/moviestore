@@ -1,5 +1,5 @@
 import React from "react";
-import '../css/movieCard.css'
+import '../css/Favorites.css'
 
 function Favorites(){
     return(

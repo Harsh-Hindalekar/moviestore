@@ -1,5 +1,5 @@
 import React from "react";
-import '../css/movieCard.css'
+import '../css/MovieCard.css'
 
 function MovieCard({movie}){
     function onClickHandler(){
